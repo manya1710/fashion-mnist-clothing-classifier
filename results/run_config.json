@@ -1,0 +1,29 @@
+{
+  "training_images": 20000,
+  "validation_images": 5000,
+  "test_images": 10000,
+  "split_seed": 31415,
+  "classes": [
+    "T-shirt/top",
+    "Trouser",
+    "Pullover",
+    "Dress",
+    "Coat",
+    "Sandal",
+    "Shirt",
+    "Sneaker",
+    "Bag",
+    "Ankle boot"
+  ],
+  "epochs": 6,
+  "batch_size": 256,
+  "seeds": [
+    42,
+    73,
+    101
+  ],
+  "threads": 4,
+  "torch": "2.7.1+cpu",
+  "numpy": "2.3.5",
+  "selection": "highest validation accuracy, earliest epoch on ties"
+}
